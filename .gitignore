@@ -6,3 +6,5 @@ tutor.db
 .env
 .venv/
 photos/
+transcripts/
+smoke_out/

@@ -1,0 +1,5 @@
+{
+  "_about": "Settings for Jigyasa sessions. auto_switch_mode: when false (default), the suggested next mode is only shown, never used. Transcripts are one JSONL file per session.",
+  "auto_switch_mode": false,
+  "suggest_next_mode": true
+}

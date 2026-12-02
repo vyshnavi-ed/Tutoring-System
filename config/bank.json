@@ -1,0 +1,9 @@
+{
+  "_about": "Settings for the phenomena bank. tutor_statuses: only entries with these statuses reach the tutor.",
+  "tutor_statuses": ["Ready", "In pilot"],
+  "statuses": ["Draft", "Needs review", "Ready", "In pilot", "Retired"],
+  "grades": ["6", "7", "8"],
+  "subjects": ["Physics", "Chemistry", "Biology", "Earth & Space"],
+  "modes": ["structured", "guided", "open"],
+  "safety_words_needing_taste_warning": ["water", "food", "liquid", "drink", "juice", "milk", "oil", "syrup", "solution", "soup", "tea", "chai"]
+}

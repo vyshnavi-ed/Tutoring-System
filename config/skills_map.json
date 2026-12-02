@@ -1,0 +1,10 @@
+{
+  "_about": "Maps the tutor's SKILLS letters (a-g, from tutor_rules) onto the 12 process skills in tutor/buddy/skills.py. Change a letter's skill here; the tutor's wording stays the same.",
+  "a": {"meaning": "noticed the important observation", "skill": "observing"},
+  "b": {"meaning": "made a prediction with a reason", "skill": "predicting"},
+  "c": {"meaning": "named what to change, measure and keep the same", "skill": "controlling_variables"},
+  "d": {"meaning": "designed a fair test or a fair way to use evidence", "skill": "experimenting"},
+  "e": {"meaning": "recorded data or evidence clearly", "skill": "communicating"},
+  "f": {"meaning": "made a claim backed by their own evidence", "skill": "interpreting_data"},
+  "g": {"meaning": "asked a new question at Reflect", "skill": "questioning"}
+}
